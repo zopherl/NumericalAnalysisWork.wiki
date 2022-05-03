@@ -1,10 +1,9 @@
-Dataset used: 
-Subject area: Sales of pharmaceuticals.
-Work authors: Sophia Duhina, Julia Cherniavska
-[Dataset](https://www.kaggle.com/milanzdravkovic/pharma-sales-data) author: Milan Zdravković
+Dataset used: \n
+Subject area: Sales of pharmaceuticals. \n
+Work authors: Sophia Duhina, Julia Cherniavska \n
+[Dataset](https://www.kaggle.com/milanzdravkovic/pharma-sales-data) author: Milan Zdravković \n
 
-In accordance with the set goal and hypotheses, the following were determined
-objectives of the study:
+In accordance with the set goal and hypotheses, the following were determined objectives of the study:
 1. Carry out theoretical and methodological analysis of the subject area;
 2. Carry out preliminary data processing, descriptive statistics, build a histogram and cumulant;
 3. Identify time series trends by smoothing methods;
