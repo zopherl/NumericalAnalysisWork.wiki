@@ -9,8 +9,7 @@ In accordance with the set goal and hypotheses, the following were determined ob
 3. Identify time series trends by smoothing methods;
 4. Carry out correlation analysis;
 5. Conduct cluster data analysis.
-Object of research: sales of pharmaceuticals.
-Subject of research: data on pharmaceutical sales
-drugs.
+### Object of research: sales of pharmaceuticals.
+### Subject of research: data on pharmaceutical sales drugs.
 
-Language: R
+### Language: R
