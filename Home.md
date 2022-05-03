@@ -13,3 +13,5 @@ In accordance with the set goal and hypotheses, the following were determined ob
 ### Subject of research: data on pharmaceutical sales drugs.
 
 ### Language: R
+### Code: 
+https://github.com/zopherl/NumericalAnalysisWork/tree/main/RR1
